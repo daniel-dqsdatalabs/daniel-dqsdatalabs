@@ -54,7 +54,7 @@ Most of my production code belongs to clients, so it lives in private repositori
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Languages: Python, SQL. Data: Apache Spark, Databricks, Delta Lake, Apache Iceberg, Kafka, Debezium, Flink, DuckDB, PostgreSQL. Cloud: AWS Lambda, DynamoDB, S3, Azure Data Factory, Event Hubs, Synapse, ADLS. AI: LLM APIs, MCP, agents, llama.cpp, MLX, Ollama, Claude Code, Grok Build, OpenCode, herdr, RAG, local LLMs.cpp, Ollama, MLX. Delivery: Docker, GitHub Actions, Django, Celery, uv, ruff, pytest.">
+  <img src="assets/stack-light.svg" width="100%" alt="Languages: Python, SQL. Data: Apache Spark, Databricks, Delta Lake, Apache Iceberg, Kafka, Debezium, Flink, DuckDB, PostgreSQL. Cloud: AWS Lambda, DynamoDB, S3, Azure Data Factory, Event Hubs, Synapse, ADLS. AI: LLM APIs, MCP, agents, llama.cpp, MLX, Ollama, Claude Code, Grok Build, OpenCode, herdr, RAG, local LLMs. Delivery: Docker, GitHub Actions, Django, Celery, uv, ruff, pytest.">
 </picture>
 
 ## How I work
