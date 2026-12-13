@@ -46,7 +46,7 @@ At Elastacloud (London) I cut pipeline processing time by 60% by moving workload
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Languages: Python, SQL, Scala. Data: Apache Spark, Databricks, Delta Lake, Apache Iceberg, Kafka, Debezium, Flink, DuckDB, PostgreSQL. Cloud: AWS Lambda, DynamoDB, S3, Azure Data Factory, Event Hubs, Synapse, ADLS. AI: LLM APIs, MCP, agents, llama.cpp, MLX, Ollama. Delivery: Docker, GitHub Actions, Django, Celery, uv, ruff, pytest.">
+  <img src="assets/stack-light.svg" width="100%" alt="Languages: Python, SQL. Data: Apache Spark, Databricks, Delta Lake, Apache Iceberg, Kafka, Debezium, Flink, DuckDB, PostgreSQL. Cloud: AWS Lambda, DynamoDB, S3, Azure Data Factory, Event Hubs, Synapse, ADLS. AI: LLM APIs, MCP, agents, llama.cpp, MLX, Ollama. Delivery: Docker, GitHub Actions, Django, Celery, uv, ruff, pytest.">
 </picture>
 
 ## How I work

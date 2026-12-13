@@ -577,7 +577,7 @@ class CareerTimeline:
                       "amber"),
         CareerChapter("Data consultant", "2014 – 2021", "AWS · Azure · Spark", 2014.0, 2021.1,
                       "cyan"),
-        CareerChapter("Elastacloud, UK", "2021 – 2023 · remote", "Databricks · Scala", 2021.1,
+        CareerChapter("Elastacloud, UK", "2021 – 2023 · remote", "Databricks · Python", 2021.1,
                       2023.0, "violet"),
         CareerChapter("GSTi, US", "2023 – 2024 · remote", "PostgreSQL · DataOps", 2023.0, 2025.0,
                       "rose"),
@@ -677,7 +677,7 @@ class StackPanel:
     CHIP: Final[Chip] = Chip("", size=12, height=28, padding=11)
 
     GROUPS: Final[tuple[StackGroup, ...]] = (
-        StackGroup("LANGUAGES", "cyan", ("Python", "SQL", "Scala")),
+        StackGroup("LANGUAGES", "cyan", ("Python", "SQL")),
         StackGroup("DATA", "amber", ("Apache Spark", "Databricks", "Delta Lake", "Apache Iceberg",
                                      "Kafka", "Debezium", "Flink", "DuckDB", "PostgreSQL")),
         StackGroup("CLOUD", "emerald", ("AWS Lambda", "DynamoDB", "S3", "Azure Data Factory",
