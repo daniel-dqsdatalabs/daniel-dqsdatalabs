@@ -741,6 +741,104 @@ class StackPanel:
         return "".join(parts)
 
 
+@final
+@dataclass(frozen=True, slots=True)
+class PrivateProject:
+    title: str
+    summary: str
+    chips: tuple[str, ...]
+    accent: AccentName
+
+
+@final
+class PrivateWorkPanel:
+    WIDTH: Final[int] = 900
+    ROW_HEIGHT: Final[int] = 64
+    PADDING: Final[int] = 10
+    RIGHT_EDGE: Final[int] = 876
+    CHIP_GAP: Final[int] = 6
+
+    PROJECTS: Final[tuple[PrivateProject, ...]] = (
+        PrivateProject(
+            "Django SaaS in production",
+            "LLM and OCR document extraction, Celery workers, versioned releases, pre-migration "
+            "backups, auto-rollback.",
+            ("Django", "Celery", "Docker", "GitHub Actions"),
+            "emerald",
+        ),
+        PrivateProject(
+            "Financial data warehouse on an Oracle ERP",
+            "Star schema in PL/SQL, orchestrated ETL with per-step logs, cash flow reconciled to "
+            "the cent with the bank.",
+            ("Oracle", "PL/SQL", "Power BI"),
+            "amber",
+        ),
+        PrivateProject(
+            "Tax-credit recalculation and reconciliation",
+            "DuckDB SQL over multi-sheet Excel dumps: recomputes credits by product code and "
+            "period, audits every match.",
+            ("DuckDB", "Polars", "pytest"),
+            "cyan",
+        ),
+        PrivateProject(
+            "Legal report automation",
+            "Generates a 340-page report in a legal SaaS, parses 3,500+ case updates, builds the "
+            "monthly Word report.",
+            ("Playwright", "pypdf", "SQLite"),
+            "violet",
+        ),
+        PrivateProject(
+            "Government portal scrapers",
+            "Debt registry and e-invoice XML downloads with checkpoints, desktop UIs, and a "
+            "lead-generation pipeline.",
+            ("Playwright", "Flet", "typer"),
+            "rose",
+        ),
+        PrivateProject(
+            "Public financing data explorer",
+            "FastAPI over 2.5M+ records in PostgreSQL: async queries, Excel export, monthly "
+            "refresh, deployed on Azure.",
+            ("FastAPI", "PostgreSQL", "Azure"),
+            "slate",
+        ),
+    )
+
+    @property
+    def name(self) -> str:
+        return "private-work"
+
+    def render(self, theme: Theme) -> str:
+        height = 2 * self.PADDING + len(self.PROJECTS) * self.ROW_HEIGHT
+        document = SvgDocument(
+            self.WIDTH, height,
+            "Private work since 2025. " + " ".join(f"{project.title}: {project.summary}"
+                                                  for project in self.PROJECTS),
+        )
+        document.add(Markup.rect(0.5, 0.5, self.WIDTH - 1, height - 1, radius=14,
+                                 fill=theme.surface, stroke=theme.border))
+        for index, project in enumerate(self.PROJECTS):
+            top = self.PADDING + index * self.ROW_HEIGHT
+            if index:
+                document.add(f'<line x1="20" y1="{top:g}" x2="{self.WIDTH - 20}" y2="{top:g}" '
+                             f'stroke="{theme.border}"/>')
+            document.add(self._row(project, top, theme))
+        return document.render()
+
+    def _row(self, project: PrivateProject, top: float, theme: Theme) -> str:
+        color = theme.accent(project.accent)
+        parts = [
+            f'<circle cx="30" cy="{top + 24:g}" r="4.5" fill="{color}"/>',
+            Markup.text(44, top + 29, project.title, size=14.5, fill=theme.text, weight=700),
+            Markup.text(44, top + 50, project.summary, size=13, fill=theme.body),
+        ]
+        chips = [Chip(label, size=10.5, height=22, padding=8) for label in project.chips]
+        x = self.RIGHT_EDGE - sum(chip.width for chip in chips) - self.CHIP_GAP * (len(chips) - 1)
+        for chip in chips:
+            parts.append(chip.render(x, top + 12, theme))
+            x += chip.width + self.CHIP_GAP
+        return "".join(parts)
+
+
 PROJECT_CARDS: Final[tuple[ProjectCard, ...]] = (
     ProjectCard(
         slug="spark-playground",
@@ -797,18 +895,6 @@ PROJECT_CARDS: Final[tuple[ProjectCard, ...]] = (
         accent="rose",
         icon="sparkle",
     ),
-    ProjectCard(
-        slug="client-work",
-        title="client work",
-        subtitle="production systems · 2025 – now",
-        lines=("Django + Celery platform with LLM document",
-               "extraction; MCP servers for a legal SaaS;",
-               "financial BI on an Oracle ERP in Power BI."),
-        chips=("Django", "Celery", "LLMs", "MCP", "Power BI"),
-        accent="slate",
-        icon="briefcase",
-        is_public=False,
-    ),
 )
 
 
@@ -833,7 +919,8 @@ if __name__ == "__main__":
     repository_root = Path(__file__).resolve().parent.parent
     builder = AssetBuilder(
         repository_root / "assets",
-        (HeaderBanner(), PipelineDiagram(), *PROJECT_CARDS, CareerTimeline(), StackPanel()),
+        (HeaderBanner(), PipelineDiagram(), *PROJECT_CARDS, PrivateWorkPanel(), CareerTimeline(),
+         StackPanel()),
     )
     for path in builder.build():
         print(path.relative_to(repository_root))

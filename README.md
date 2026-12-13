@@ -32,8 +32,16 @@ At Elastacloud (London) I cut pipeline processing time by 60% by moving workload
 </p>
 <p align="center">
 <a href="https://github.com/daniel-dqsdatalabs/tech-demos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tech-demos-dark.svg"><img src="assets/card-tech-demos-light.svg" width="49%" alt="tech-demos: a monorepo where coding agents ship small AI demos behind a strict quality gate."></picture></a>
-<a href="https://www.linkedin.com/in/danielqsantos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-client-work-dark.svg"><img src="assets/card-client-work-light.svg" width="49%" alt="Client work, private: a Django and Celery platform with LLM document extraction, MCP servers for a legal SaaS, and financial BI on an Oracle ERP in Power BI."></picture></a>
 </p>
+
+## Private work
+
+Most of my production code belongs to clients, so it lives in private repositories. Since 2025:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/private-work-dark.svg">
+  <img src="assets/private-work-light.svg" width="100%" alt="Private work since 2025. Django SaaS in production: LLM and OCR document extraction, Celery workers, versioned releases, pre-migration backups, auto-rollback. Financial data warehouse on an Oracle ERP: star schema in PL/SQL, orchestrated ETL, cash flow reconciled to the cent with the bank. Tax-credit recalculation and reconciliation with DuckDB over multi-sheet Excel dumps. Legal report automation: a 340-page report parsed into a monthly Word report. Government portal scrapers with checkpoints, desktop UIs and a lead-generation pipeline. Public financing data explorer: FastAPI over 2.5M+ records in PostgreSQL, deployed on Azure.">
+</picture>
 
 ## Career
 
