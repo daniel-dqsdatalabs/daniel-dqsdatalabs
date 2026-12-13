@@ -579,7 +579,7 @@ class CareerTimeline:
                       "cyan"),
         CareerChapter("Elastacloud, UK", "2021 – 2023 · remote", "Databricks · Python", 2021.1,
                       2023.0, "violet"),
-        CareerChapter("GSTi, US", "2023 – 2024 · remote", "PostgreSQL · DataOps", 2023.0, 2025.0,
+        CareerChapter("GSTi, US", "2023 – 2024 · remote", "AWS · Python · Django", 2023.0, 2025.0,
                       "rose"),
         CareerChapter("Data & AI engineer", "2025 – now", "LLMs · MCP · agents", 2025.0, 2027.0,
                       "emerald"),

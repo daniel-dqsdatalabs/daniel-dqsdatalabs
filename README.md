@@ -47,7 +47,7 @@ Most of my production code belongs to clients, so it lives in private repositori
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" width="100%" alt="Career: software developer 2006 to 2009, BI specialist 2009 to 2014, independent data consultant 2014 to 2021, Elastacloud UK remote 2021 to 2023, GSTi US remote 2023 to 2024, data and AI engineer since 2025.">
+  <img src="assets/timeline-light.svg" width="100%" alt="Career: software developer 2006 to 2009, BI specialist 2009 to 2014, independent data consultant 2014 to 2021, Elastacloud UK remote 2021 to 2023, GSTi US remote 2023 to 2024 (AWS pipelines for financial market data), data and AI engineer since 2025.">
 </picture>
 
 ## Stack
