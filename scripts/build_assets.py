@@ -682,7 +682,9 @@ class StackPanel:
                                      "Kafka", "Debezium", "Flink", "DuckDB", "PostgreSQL")),
         StackGroup("CLOUD", "emerald", ("AWS Lambda", "DynamoDB", "S3", "Azure Data Factory",
                                         "Event Hubs", "Synapse", "ADLS")),
-        StackGroup("AI", "violet", ("LLM APIs", "MCP", "Agents", "llama.cpp", "MLX", "Ollama")),
+        StackGroup("AI", "violet", ("Claude Code", "Grok Build", "OpenCode", "herdr", "RAG",
+                                      "Local LLMs", "MCP", "Agents", "llama.cpp", "Ollama",
+                                      "MLX")),
         StackGroup("DELIVERY", "rose", ("Docker", "GitHub Actions", "Django", "Celery", "uv",
                                         "ruff", "pytest")),
     )
