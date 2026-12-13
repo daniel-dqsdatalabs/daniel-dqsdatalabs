@@ -22,15 +22,15 @@ At Elastacloud (London) I cut pipeline processing time by 60% by moving workload
 
 ## Featured work
 
-<p>
+<p align="center">
 <a href="https://github.com/daniel-dqsdatalabs/spark-playground"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spark-playground-dark.svg"><img src="assets/card-spark-playground-light.svg" width="49%" alt="spark-playground: lakehouse lab on a local Spark cluster with scenarios for data skew, SCD Type 2 with Delta MERGE, streaming watermarks and late-data reconciliation."></picture></a>
 <a href="https://github.com/daniel-dqsdatalabs/bigdata-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bigdata-stack-dark.svg"><img src="assets/card-bigdata-stack-light.svg" width="49%" alt="bigdata-stack: data engineering sandbox with Spark, Flink, Kafka 4.0, MinIO and PostgreSQL in one docker compose up."></picture></a>
 </p>
-<p>
+<p align="center">
 <a href="https://github.com/daniel-dqsdatalabs/agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agents-dark.svg"><img src="assets/card-agents-light.svg" width="49%" alt="agents: one LLM client driving OpenAI Agents SDK, CrewAI, AutoGen, LangGraph, smolagents and MCP against the same local model."></picture></a>
 <a href="https://github.com/daniel-dqsdatalabs/ministack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ministack-dark.svg"><img src="assets/card-ministack-light.svg" width="49%" alt="ministack: typed Python wrappers for a local AWS emulator, 390 operations across 10 services, all unit-tested."></picture></a>
 </p>
-<p>
+<p align="center">
 <a href="https://github.com/daniel-dqsdatalabs/tech-demos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tech-demos-dark.svg"><img src="assets/card-tech-demos-light.svg" width="49%" alt="tech-demos: a monorepo where coding agents ship small AI demos behind a strict quality gate."></picture></a>
 <a href="https://www.linkedin.com/in/danielqsantos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-client-work-dark.svg"><img src="assets/card-client-work-light.svg" width="49%" alt="Client work, private: a Django and Celery platform with LLM document extraction, MCP servers for a legal SaaS, and financial BI on an Oracle ERP in Power BI."></picture></a>
 </p>
